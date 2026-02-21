@@ -1,3 +1,4 @@
+/* RESET AND BASIC STYLING */
 * {
     padding: 0px;
     margin: 0px;
@@ -9,11 +10,18 @@ body {
     height: 100%;
 }
 
+h1 {
+    padding: 20px;
+    color: rgb(244, 244, 244);
+}
+
+/* MAIN CONTAINERS */
 .main-container {
     width: 100%;
     height: 100%;
     padding: 2rem;
     display: flex;
+    flex-direction: column;
     justify-content: center;
     align-items: center;
     background-color: #2E2E2E;
@@ -32,11 +40,14 @@ body {
     align-items: center;
 }
 
+/* INSIDE CALCULATOR */
 .display {
-    border: 1px solid black;
+    /* border: 1px solid black; */
     width: 350px;
     height: 100px;
     margin-top: 20px;
+    border-radius: 10px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.3);
 }
 
 .buttons-grid {
@@ -55,12 +66,21 @@ body {
 }
 
 .buttons-grid>* {
-    border: 1px solid black;
+    /* Apply this rules to all grid chilidren */
+    /* border: 1px solid black; */
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.3);
     display: flex;
     justify-content: center;
     align-items: center;
+    transition: background 0.2s ease;
+    border-radius: 10px;
 }
 
+.buttons-grid>*:hover {
+    background-color: rgb(122, 210, 179);
+}
+
+/* Defining Grid Areas */
 .clear {
     grid-area: clear;
 }
@@ -127,4 +147,19 @@ body {
 
 .multiply {
     grid-area: multiply;
+}
+
+.plus:hover,
+.minus:hover,
+.division:hover,
+.multiply:hover {
+    background-color: cadetblue;
+}
+
+.clear:hover {
+    background-color: red;
+}
+
+.equal:hover {
+    background-color: green;
 }
