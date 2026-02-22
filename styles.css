@@ -88,7 +88,6 @@ p {
 }
 
 button {
-    /* Apply this rules to all grid chilidren */
     border: 1px solid white;
     box-shadow: 0 4px 20px rgba(0, 0, 0, 0.3);
     display: flex;
@@ -181,6 +180,7 @@ button:hover {
     background-color: rgb(178, 180, 215);
 }
 
+/* Override hover color on operator symbols */
 .plus:hover,
 .minus:hover,
 .division:hover,
