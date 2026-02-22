@@ -65,18 +65,19 @@ h1 {
         "cero cero dot multiply equal";
 }
 
-.buttons-grid>* {
+button {
     /* Apply this rules to all grid chilidren */
-    /* border: 1px solid black; */
+    border: 1px solid white;
     box-shadow: 0 4px 20px rgba(0, 0, 0, 0.3);
     display: flex;
     justify-content: center;
     align-items: center;
     transition: background 0.2s ease;
     border-radius: 10px;
+    background-color: aliceblue;
 }
 
-.buttons-grid>*:hover {
+button:hover {
     background-color: rgb(122, 210, 179);
 }
 
