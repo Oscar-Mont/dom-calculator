@@ -21,7 +21,7 @@ function manageClick(btn) {
         return;
     } else if (value === "=") {
         manageEqual();
-    } else if (value === "Clear") {
+    } else if (value === "Limpiar") {
         clear();
     }
 }
