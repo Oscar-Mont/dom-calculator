@@ -43,6 +43,8 @@ function manageNumber(value) {
 
 function manageOperator(value) {
     if (operator != "") {
+        alert("La calculadora solo soporta una operación a la vez.")
+        clear();
         return;
     } else {
         operator = value;
