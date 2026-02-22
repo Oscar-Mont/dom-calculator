@@ -8,11 +8,29 @@
 html,
 body {
     height: 100%;
+    font-family: "Orbitron", sans-serif;
 }
 
 h1 {
     padding: 20px;
     color: rgb(244, 244, 244);
+}
+
+p {
+    padding: 5px;
+}
+
+#description {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    color: white;
+    margin-top: 30px;
+    padding: 10px;
+    border: 2px solid rgb(222, 245, 222);
+    border-radius: 5px;
+    font-size: large;
 }
 
 /* MAIN CONTAINERS */
@@ -30,7 +48,7 @@ h1 {
 .calculator-body {
     border: 1px solid black;
     width: 500px;
-    height: 500px;
+    height: 600px;
     background-color: aliceblue;
     box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
     border-radius: 10px;
@@ -48,11 +66,13 @@ h1 {
     margin-top: 20px;
     border-radius: 10px;
     box-shadow: 0 4px 20px rgba(0, 0, 0, 0.3);
+    font-family: "Orbitron", sans-serif;
+    font-size: 50px;
 }
 
 .buttons-grid {
     width: 350px;
-    height: 300px;
+    height: 350px;
     display: grid;
     grid-template-columns: 1fr 1fr 1fr 1fr 1fr;
     grid-template-rows: 1fr 1fr 1fr 1fr;
@@ -75,6 +95,8 @@ button {
     transition: background 0.2s ease;
     border-radius: 10px;
     background-color: aliceblue;
+    font-family: "Orbitron", sans-serif;
+    font-weight: bold;
 }
 
 button:hover {
@@ -84,10 +106,12 @@ button:hover {
 /* Defining Grid Areas */
 .clear {
     grid-area: clear;
+    background-color: rgb(218, 197, 197);
 }
 
 .equal {
     grid-area: equal;
+    background-color: rgb(142, 170, 142);
 }
 
 .cero {
@@ -96,6 +120,7 @@ button:hover {
 
 .dot {
     grid-area: dot;
+    font-size: larger;
 }
 
 .one {
@@ -136,31 +161,35 @@ button:hover {
 
 .plus {
     grid-area: plus;
+    background-color: rgb(178, 180, 215);
 }
 
 .minus {
     grid-area: minus;
+    background-color: rgb(178, 180, 215);
 }
 
 .division {
     grid-area: division;
+    background-color: rgb(178, 180, 215);
 }
 
 .multiply {
     grid-area: multiply;
+    background-color: rgb(178, 180, 215);
 }
 
 .plus:hover,
 .minus:hover,
 .division:hover,
 .multiply:hover {
-    background-color: cadetblue;
+    background-color: rgb(141, 147, 250);
 }
 
 .clear:hover {
-    background-color: red;
+    background-color: rgb(201, 154, 154);
 }
 
 .equal:hover {
-    background-color: green;
+    background-color: rgb(144, 228, 144);
 }
